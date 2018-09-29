@@ -1,1 +1,1 @@
-Welcome to the BedrockMod wiki!
+Moved to https://bdsm.gitbook.io/mod
